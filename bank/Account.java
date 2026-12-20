@@ -16,7 +16,6 @@ public class Account {
         return id;
     }
 
-    // Синхронизируем по монитору самого объекта Account (Лекция 9)
     public synchronized long getBalance() {
         return balance;
     }
